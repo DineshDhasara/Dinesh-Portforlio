@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dinesh - Professional Software Engineer & AI Developer Portfolio. Building high-performance web applications and intelligent data solutions.">
+    <title>Dinesh's Portfolio</title>
+    <!-- Google Fonts: Outfit (modern, geometric, high-performance web font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for developer iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Core JavaScript file (deferred to prevent blocking rendering) -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- LIGHTWEIGHT BACKGROUND SHAPES, GRID & CANVAS -->
+    <div class="bg-glow-container" aria-hidden="true">
+        <canvas id="bg-canvas"></canvas>
+        <div class="bg-grid-overlay"></div>
+        <div class="mouse-glow" id="mouse-glow"></div>
+        <div class="glow-blob blob-1"></div>
+        <div class="glow-blob blob-2"></div>
+        <div class="glow-blob blob-3"></div>
+    </div>
+
+    <!-- STICKY NAVBAR -->
+    <header class="header" role="banner">
+        <nav class="navbar" aria-label="Main Navigation">
+            <!-- Brand Logo -->
+            <a href="#home" class="logo" aria-label="Dinesh Portfolio Home">
+                <span>Dinesh's </span>Portfolio
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certified</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">References</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- MAIN PORTFOLIO CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <!-- Left: Hero Text Detail -->
+                <div class="hero-content">
+                    <span class="greeting-badge">Open To Work </span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight-text">Dinesh</span></h1>
+                    <h2 class="hero-subtitle">I am a <span id="typing-text" class="typed-text"></span><span
+                            class="cursor" aria-hidden="true">&nbsp;</span></h2>
+                    <p class="hero-description">
+                        A performance-driven Software Engineer & AI Developer specializing in scalable web systems, data
+                        pipelines, and intelligent interfaces. Focused on code efficiency and premium user experience.
+                    </p>
+                    <!-- CTA Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" aria-label="Jump to my featured work">View My
+                            Work</a>
+                        <!-- Resume Download link -->
+                        <a href="resume.pdf" download="Dinesh's Resume.pdf" class="btn btn-secondary"
+                            aria-label="Download my resume PDF">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+                        </a>
+                    </div>
+                    <!-- Social Links -->
+                    <div class="hero-socials">
+                        <a href="https://github.com/DineshDhasara" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub Profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/dineshdhasara/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Twitter Profile"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                        <a href="mailto:dineshdhasara@gmail.com" aria-label="Email Dinesh"><i
+                                class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <!-- Right: Sleek Interactive SVG Workspace -->
+                <!-- Right Side Hero Image -->
+                <div class="hero-image">
+                    <div class="profile-image-wrapper">
+
+                        <!-- Soft Glow -->
+                        <div class="profile-glow"></div>
+
+                        <!-- Accent Dot -->
+                        <div class="accent-dot"></div>
+
+                        <!-- Your Photo -->
+                        <img src="images/Dinesh pic.jpeg" alt="Dinesh Profile Photo" class="profile-image">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT ME SECTION -->
+
+        <section id="about" class="about-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="about-grid">
+
+                    <!-- Left Side: Bio -->
+                    <div class="about-text-content">
+                        <h3>
+                            Passionate about building modern web applications
+                            and exploring AI technologies.
+                        </h3>
+
+                        <p>
+                            I am Dinesh, a B.E. Computer Science and Engineering
+                            (Artificial Intelligence & Machine Learning) student
+                            at M. Kumarasamy College of Engineering, Karur.
+                            I am passionate about web development, AI,
+                            and creating clean, user-friendly digital experiences.
+                        </p>
+
+                        <p>
+                            I enjoy building responsive websites, learning
+                            modern frontend technologies, and improving my
+                            skills in React.js, JavaScript, Machine Learning,
+                            Databases, and problem-solving.
+                        </p>
+
+                        <div class="bio-highlights">
+
+                            <div class="bio-highlight-item">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                <span>
+                                    Frontend Development with HTML, CSS,
+                                    JavaScript & React.js
+                                </span>
+                            </div>
+
+                            <div class="bio-highlight-item">
+                                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                                <span>
+                                    Learning AI, Machine Learning &
+                                    Database Technologies
+                                </span>
+                            </div>
+
+                            <div class="bio-highlight-item">
+                                <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+                                <span>
+                                    Focused on clean UI, responsive design
+                                    & continuous learning
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Stats -->
+
+                    <div class="about-stats">
+
+                        <!-- Tech Stack -->
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                            </div>
+                            <h4>Tech Stack</h4>
+                            <p class="stat-number">Frontend Dev</p>
+                            <p class="stat-desc">
+                                HTML, CSS, JS, React
+                            </p>
+                        </div>
+
+                        <!-- Certification -->
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                            </div>
+                            <h4>Certification</h4>
+                            <p class="stat-number">CSA Certified</p>
+                            <p class="stat-desc">
+                                ServiceNow
+                            </p>
+                        </div>
+
+                        <!-- Academic Journey -->
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">
+                                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            </div>
+                            <h4>Academic Journey</h4>
+                            <p class="stat-number">B.E. CSE</p>
+                            <p class="stat-desc">
+                                2023 – 2027
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT I BUILD (SERVICES) SECTION -->
+        <section id="services" class="services-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Specializations</span>
+                    <h2 class="section-title">What I Build</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                        <h3>AI Integrations</h3>
+                        <p>
+                            Deploying custom AI search architectures, RAG pipelines, and API mappings for LLMs.
+                            Structuring local vector embeddings to make document querying fast and secure.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+                        </div>
+                        <h3>Full-Stack Systems</h3>
+                        <p>
+                            Developing high-performance API services, secure databases (PostgreSQL, MongoDB),
+                            WebSocket
+                            streams, and backend tasks designed to scale smoothly.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></div>
+                        <h3>Responsive UIs</h3>
+                        <p>
+                            Building clean, fast, and accessible user interfaces. I use native web technologies
+                            to
+                            minimize reflows, ensuring high-speed rendering on all device sizes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Competencies</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Languages Group -->
+                    <div class="glass-card skill-group">
+                        <h3><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Languages</h3>
+                        <div class="skills-list-wrapper">
+                            <!-- Java -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-java" aria-hidden="true"></i>
+                                        Java</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <!-- SQL -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-database" aria-hidden="true"></i>
+                                        SQL</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <!-- Python -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-python" aria-hidden="true"></i>
+                                        Python</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI & Full Stack Group -->
+                    <div class="glass-card skill-group">
+                        <h3><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Web & Development</h3>
+                        <div class="skills-list-wrapper">
+                            <!-- HTML/CSS -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-html5" aria-hidden="true"></i>
+                                        HTML / CSS</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <!-- JavaScript -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-js" aria-hidden="true"></i>
+                                        JavaScript</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <!-- React.js/Node.js -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-react" aria-hidden="true"></i>
+                                        React.js / Node.js</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI / AIML / Database -->
+                    <div class="glass-card skill-group">
+                        <h3><i class="fa-solid fa-microchip" aria-hidden="true"></i> AI / AIML / Database</h3>
+                        <div class="skills-list-wrapper">
+                            <!-- Git -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-brain" aria-hidden="true"></i>
+                                        Machine Learning
+                                    </span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <!-- Data Structures -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-diagram-project"
+                                            aria-hidden="true"></i>
+                                        Data Structures</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <!-- AI Models / APIs -->
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-robot" aria-hidden="true"></i>
+                                        AI Models / APIs</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar-fill" data-progress="70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <!-- CERTIFICATIONS SECTION -->
+        <section id="certifications" class="certifications-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Achievements</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="underline"></div>
+                    <p class="section-desc">
+                        Validated expertise through industry-recognized certifications.
+                    </p>
+                </div>
+
+                <div class="certs-grid">
+
+                    <!-- ServiceNow -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-image-wrapper">
+                            <a href="certificates/servicenow-csa.jpg.png" target="_blank">
+                                <img src="certificates/servicenow-csa.jpg.png" alt="ServiceNow CSA" class="cert-image">
+                                <div class="cert-overlay">
+                                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="cert-info">
+                            <div class="cert-badge">
+                                <i class="fa-solid fa-certificate"></i> Certified
+                            </div>
+                            <h3 class="cert-title">
+                                ServiceNow Certified System Administrator
+                            </h3>
+                            <p class="cert-issuer">
+                                <i class="fa-solid fa-building"></i> ServiceNow
+                            </p>
+                            <p class="cert-date">
+                                <i class="fa-regular fa-calendar"></i> May 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SAP -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-image-wrapper">
+                            <a href="certificates/sap-signavio.jpg.png" target="_blank">
+                                <img src="certificates/sap-signavio.jpg.png" alt="SAP Signavio" class="cert-image">
+                                <div class="cert-overlay">
+                                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="cert-info">
+                            <div class="cert-badge">
+                                <i class="fa-solid fa-certificate"></i> Certified
+                            </div>
+                            <h3 class="cert-title">
+                                SAP Certified – Process Data Analyst
+                            </h3>
+                            <p class="cert-issuer">
+                                <i class="fa-solid fa-building"></i> SAP Signavio
+                            </p>
+                            <p class="cert-date">
+                                <i class="fa-regular fa-calendar"></i> March 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Oracle -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-image-wrapper">
+                            <a href="certificates/oracle-ai-vector.jpg.png" target="_blank">
+                                <img src="certificates/oracle-ai-vector.jpg.png" alt="Oracle AI Vector Search"
+                                    class="cert-image">
+                                <div class="cert-overlay">
+                                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="cert-info">
+                            <div class="cert-badge">
+                                <i class="fa-solid fa-certificate"></i> Certified
+                            </div>
+                            <h3 class="cert-title">
+                                Oracle AI Vector Search Certified Professional
+                            </h3>
+                            <p class="cert-issuer">
+                                <i class="fa-solid fa-building"></i> Oracle University
+                            </p>
+                            <p class="cert-date">
+                                <i class="fa-regular fa-calendar"></i> October 2025
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Featured Creations</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ai">AI & Smart Apps</button>
+                    <button class="filter-btn" data-filter="web">Web Systems</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+
+                    <!-- Project 1 -->
+                    <article class="glass-card project-card" data-category="ai">
+                        <div class="project-header">
+                            <span class="project-category">AI / E-Commerce</span>
+                            <div class="project-links">
+                                <a href="https://github.com/DineshDhasara/alert-bot.git" target="_blank"
+                                    aria-label="Offer Alert GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <h3 class="project-title">
+                            Offer Alert - Professional Deal Finder
+                        </h3>
+
+                        <p class="project-description">
+                            A modern AI-powered shopping web application that
+                            aggregates real-time offers from Amazon, Flipkart,
+                            and Myntra. Includes smart filtering, direct platform
+                            links, personalized recommendations, and an AI chatbot
+                            using Google Gemini API.
+                        </p>
+
+                        <div class="project-tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Gemini API</span>
+                            <span>Responsive UI</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="glass-card project-card" data-category="web">
+                        <div class="project-header">
+                            <span class="project-category">Healthcare / Web System</span>
+                            <div class="project-links">
+                                <a href="https://github.com/DineshDhasara/Patient-Appointment-Scheduling-System.git"
+                                    target="_blank" aria-label="Patient Appointment GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <h3 class="project-title">
+                            Patient Appointment Scheduling System
+                        </h3>
+
+                        <p class="project-description">
+                            A web-based healthcare platform for booking,
+                            managing, and tracking medical appointments.
+                            Includes role-based dashboards for patients,
+                            doctors, and admins, secure authentication,
+                            email reminders, and real-time scheduling.
+                        </p>
+
+                        <div class="project-tech-tags">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap</span>
+                            <span>PHPMailer</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="glass-card project-card" data-category="ai">
+                        <div class="project-header">
+                            <span class="project-category">AI / Mobile App</span>
+                            <div class="project-links">
+                                <a href="https://github.com/NadinSuryaS/SMART-PICK.git" target="_blank"
+                                    aria-label="Smart Pick GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" aria-label="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <h3 class="project-title">
+                            SMART PICK – Smartphone Recommendation App
+                        </h3>
+
+                        <p class="project-description">
+                            An intelligent Android application that recommends
+                            smartphones based on budget, usage type,
+                            performance, and brand preference. Features
+                            comparison tools, admin panel, analytics,
+                            Room database storage, and modern Jetpack Compose UI.
+                        </p>
+
+                        <div class="project-tech-tags">
+                            <span>Kotlin</span>
+                            <span>Jetpack Compose</span>
+                            <span>MVVM</span>
+                            <span>Room DB</span>
+                            <span>Gradle</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Timeline</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <!-- Centered Education Grid -->
+                <div class="education-grid">
+
+                    <!-- Left Card -->
+                    <div class="glass-card education-card">
+                        <span class="timeline-date">2023 - 2027</span>
+                        <h4 class="timeline-title">
+                            B.E. Computer Science & Engineering (AI & ML)
+                        </h4>
+                        <p class="timeline-institution">
+                            M. Kumarasamy College of Engineering, Karur
+                        </p>
+                        <p class="timeline-details">
+                            Building strong knowledge in Web Development,
+                            Machine Learning, Databases, Data Structures &
+                            Algorithms, and Software Development.
+                            Current CGPA: 7.0 / 10.
+                        </p>
+                    </div>
+
+                    <!-- Right Card -->
+                    <div class="glass-card education-card">
+                        <span class="timeline-date">2022 - 2023</span>
+                        <h4 class="timeline-title">
+                            Higher Secondary Education (12th Standard)
+                        </h4>
+                        <p class="timeline-institution">
+                            Sowdambika Group of Schools, Matric Higher Secondary
+                            School, Thuraiyur, Trichy
+                        </p>
+                        <p class="timeline-details">
+                            Completed Higher Secondary Education in the
+                            Bio-Maths stream with strong foundations in
+                            Mathematics, Biology, and Science.
+                            Secured 83% in board examinations.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- REFERENCES (TESTIMONIALS) SECTION -->
+        <section id="testimonials" class="testimonials-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Endorsements</span>
+                    <h2 class="section-title">References</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="testimonial-info">
+                                <h4>Sarah Jenkins</h4>
+                                <p>Lead Architect, Nexus Tech</p>
+                            </div>
+                            <span class="quote-icon"><i class="fa-solid fa-quote-right" aria-hidden="true"></i></span>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Alex has a unique talent for writing highly clean, optimal frontend code while
+                            managing
+                            complex database integrations. His attention to frame rendering performance is
+                            outstanding."
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="glass-card testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="testimonial-info">
+                                <h4>Marcus Vance</h4>
+                                <p>Product Manager, Sync Tech</p>
+                            </div>
+                            <span class="quote-icon"><i class="fa-solid fa-quote-right" aria-hidden="true"></i></span>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Alex successfully optimized our data dashboards, eliminating lags. He understands
+                            how to
+                            translate wireframes into performant web systems, delivering on time and with
+                            quality."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="underline" aria-hidden="true"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left Column: Quick links -->
+                    <div class="contact-info">
+                        <div class="glass-card info-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                            <div class="info-details">
+                                <h4>Email</h4>
+                                <a href="mailto:dineshdhasara@gmail.com"
+                                    aria-label="Send email to dineshdhasara@gmail.com">dineshdhasara@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card info-card">
+                            <div class="info-icon"><i class="fa-solid fa-map-pin" aria-hidden="true"></i></div>
+                            <div class="info-details">
+                                <h4>Location</h4>
+                                <p>Trichirapalli, Tamil Nadu, India (Open to Remote)</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card info-card">
+                            <div class="info-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                            </div>
+                            <div class="info-details">
+                                <h4>Availability</h4>
+                                <p>Open to Full-time Opportunities</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Form -->
+                    <div class="glass-card contact-form-wrapper">
+                        <form id="contact-form" aria-label="Contact Contact Form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="John Doe" autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" required placeholder="john@example.com"
+                                        autocomplete="email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="Project Opportunity">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required
+                                    placeholder="Tell me about your project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" aria-label="Send form message">
+                                Send Message <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                        <!-- Form Submission Result -->
+                        <div id="form-success" class="form-alert success-alert hidden" role="alert">
+                            <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Thank you! Your message
+                            has been
+                            sent successfully.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-container">
+            <a href="#home" class="logo" aria-label="Dinesh's Portfolio Home">
+                <span>Dinesh's </span>Portfolio
+            </a>
+
+            <ul class="footer-links" aria-label="Quick Nav Links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certified</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#testimonials">References</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="footer-socials">
+                <a href="https://github.com/DineshDhasara" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub Profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/dineshdhasara/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter Profile"><i
+                        class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="mailto:dineshdhasara@gmail.com" aria-label="Email Dinesh"><i class="fa-solid fa-envelope"
+                        aria-hidden="true"></i></a>
+            </div>
+
+            <p class="copyright">&copy; 2026 Dinesh. All Rights Reserved. Optimised for performance and
+                accessibility.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATING CALL TO ACTION BUTTON (Replaces the chatbot / back-to-top buttons) -->
+    <a href="#contact" id="floating-cta" class="floating-cta"
+        aria-label="Let's Build Together - Scroll to Contact Section">
+        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+        <span>Let's Build Together</span>
+        <span class="cta-pulse" aria-hidden="true"></span>
+    </a>
+
+</body>
+
+</html>
